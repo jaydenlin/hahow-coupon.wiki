@@ -1,6 +1,6 @@
 ### ❶：點選連結 [https://hahow.in/cr/web-security-intro](https://hahow.in/cr/web-security-intro) 進入課程 
 
-使用折扣碼前，請務必再三確認是由 [https://hahow.in/cr/web-security-intro](https://hahow.in/cr/web-security-intro) 網址進入購買頁面。
+使用折扣碼前，請確認是由 [https://hahow.in/cr/web-security-intro](https://hahow.in/cr/web-security-intro) 網址進入購買頁面，避免出現問題。
 
 ### ❷：點選「馬上購買」
 ![](https://raw.githubusercontent.com/jaydenlin/hahow-coupon/master/web-security-intro/buy_now.png)
