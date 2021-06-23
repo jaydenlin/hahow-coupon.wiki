@@ -11,7 +11,7 @@
 ![](https://raw.githubusercontent.com/jaydenlin/hahow-coupon/master/web-security-intro/input_coupon.png)
 
 
-### ❸ 付款頁面最下方會呈現「折扣後金額」，確定金額無誤後，再進行後續動作即可完成付款囉！
+### ❹ 付款頁面最下方會呈現「折扣後金額」，確定金額無誤後，再進行後續動作即可完成付款囉！
 
 
 ***
