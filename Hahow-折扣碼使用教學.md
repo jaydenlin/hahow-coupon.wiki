@@ -1,3 +1,5 @@
+取得折扣代碼後，可以依以下步驟進行兌換：
+
 ### ❶：點選連結 [https://hahow.in/cr/web-security-intro](https://hahow.in/cr/web-security-intro) 進入課程 
 
 使用折扣碼前，請確認是由 [https://hahow.in/cr/web-security-intro](https://hahow.in/cr/web-security-intro) 網址進入購買頁面，避免出現問題。
